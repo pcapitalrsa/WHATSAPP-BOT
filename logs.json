@@ -1,0 +1,16 @@
+client.on('message', async message => {
+    const chat = await message.getChat();
+    const escolha = message.body.trim();
+
+    if (respostasMenu[escolha]) {
+        await enviarMensagem(chat, respostasMenu[escolha]);
+        
+        // Salva log do atendimento
+        salvarLog(escolha, chat.id._serialized);
+
+        // Marca menu atual
+        menuAtual[chat.id._serialized] = escolha;
+    } else {
+        await enviarMenuPrincipal(chat);
+    }
+});

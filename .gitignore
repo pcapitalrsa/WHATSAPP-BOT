@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diretórios de build / dist
+dist/
+build/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Configurações de IDE
+.vscode/
+.idea/
+
+# Puppeteer / Chromium baixado
+**/.local-chromium/
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Cache do npm / yarn
+.npm/
+.yarn/
+.pnp.*
+
+# Ambiente
+.env
+.env.local
+.env.*.local
